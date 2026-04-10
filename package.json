@@ -1,0 +1,12 @@
+{
+  "name": "chordtrainernote-main",
+  "version": "1.0.0",
+  "description": "Interactive Jazz Chord Trainer",
+  "scripts": {
+    "start": "npx serve . -p 3000 --no-clipboard",
+    "dev": "npx serve . -p 3000 --no-clipboard"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
